@@ -1,5 +1,7 @@
 # General Relativity: the Lean proofs
 
+**DOI (all versions):** [10.5281/zenodo.24670937](https://doi.org/10.5281/zenodo.24670937) · **v1.0.0:** [10.5281/zenodo.24670938](https://doi.org/10.5281/zenodo.24670938)
+
 This repository holds the Lean 4 verification of the general-relativity work of *Physics: Particle Reconstruction and General Relativity*. Its documents are published on the site, [chrisbergstrombeamish.github.io/general-relativity](https://chrisbergstrombeamish.github.io/general-relativity/). This repository holds their mathematics, checked by Lean's kernel:
 
 - two proofs that statements general relativity rests on are false;
